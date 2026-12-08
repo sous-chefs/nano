@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of nano.
 
+## [3.0.16](https://github.com/sous-chefs/nano/compare/v3.0.15...v3.0.16) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([8915528](https://github.com/sous-chefs/nano/commit/89155287d5438735fdc786e94f54e7a6fce4c762))
+
 ## [3.0.15](https://github.com/sous-chefs/nano/compare/v3.0.14...v3.0.15) (2026-08-15)
 
 
